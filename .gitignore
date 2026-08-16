@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Generated Audio & Temp Files
+backend/static/audio/*.mp3
+!backend/static/audio/.gitkeep
+
+# Databases / Local DBs
+*.sqlite3-journal
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+mobile_app/build/
+mobile_app/.dart_tool/
+*.lock
+
+# IDEs & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+.env
